@@ -1,0 +1,6 @@
+0
+A is at 10,10
+B is at 20,30
+C is between X and A
+D is +5,-5 from B
+E is between D and X
